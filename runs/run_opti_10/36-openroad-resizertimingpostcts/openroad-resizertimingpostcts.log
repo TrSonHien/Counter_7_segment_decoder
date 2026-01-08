@@ -1,0 +1,88 @@
+if {[file exists ~/openlane2/my_script/script_matt.tcl]} {
+    source ~/openlane2/my_script/script_matt.tcl
+}
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/hien/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/hien/openlane2/designs/top_counter_7_seg/macro_7seg/lib/nom_ss_100C_1v60/seven_seg__nom_ss_100C_1v60.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/hien/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/hien/openlane2/designs/top_counter_7_seg/macro_7seg/lib/nom_ss_100C_1v60/seven_seg__nom_ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/hien/openlane2/designs/top_counter_7_seg/macro_7seg/lib/nom_ss_100C_1v60/seven_seg__nom_ss_100C_1v60.lib line 1, library seven_seg already exists.
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/hien/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/hien/openlane2/designs/top_counter_7_seg/macro_7seg/lib/nom_ss_100C_1v60/seven_seg__nom_ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/hien/openlane2/designs/top_counter_7_seg/macro_7seg/lib/nom_ss_100C_1v60/seven_seg__nom_ss_100C_1v60.lib line 1, library seven_seg already exists.
+Reading OpenROAD database at '/home/hien/openlane2/designs/top_counter_7_seg/runs/run_opti_10/34-openroad-cts/top_complex_system.odb'…
+Reading design constraints file at '/home/hien/openlane2/designs/top_counter_7_seg/src/pnr.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Setting RC values…
+[INFO RSZ-0094] Found 8 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 8 out of 8 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |            | Endpts | Endpt
+---------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |   -0.484 |       -2.9 |      8 | leds_out[26]
+       10 |       0 |       5 |        9 |      0 |     2 |   -0.231 |       -1.2 |      8 | leds_out[26]
+       20 |       0 |      13 |       15 |      0 |     2 |   -0.100 |       -0.4 |      8 | leds_out[25]
+       30 |       0 |      19 |       24 |      0 |     4 |   -0.017 |       -0.0 |      8 | leds_out[17]
+       40 |       0 |      26 |       24 |      0 |     7 |   -0.011 |       -0.0 |      8 | leds_out[17]
+       42 |       0 |      27 |       24 |      0 |     8 |    0.008 |        0.0 |      8 | leds_out[17]
+       45 |       0 |      28 |       24 |      0 |     8 |    0.008 |        0.0 |      8 | leds_out[17]
+       48 |       0 |      30 |       24 |      0 |     8 |    0.008 |        0.0 |      6 | leds_out[17]
+       50 |       0 |      31 |       24 |      0 |     8 |    0.008 |        0.0 |      6 | leds_out[17]
+       51 |       0 |      32 |       24 |      0 |     8 |    0.008 |        0.0 |      4 | leds_out[17]
+       55 |       0 |      33 |       24 |      0 |     8 |    0.008 |        0.0 |      3 | leds_out[17]
+       59 |       0 |      35 |       24 |      0 |     9 |    0.008 |        0.0 |      1 | leds_out[17]
+       60 |       0 |      35 |       24 |      0 |     9 |    0.008 |        0.0 |      1 | leds_out[17]
+       60 |       0 |      35 |       24 |      0 |     9 |    0.008 |        0.0 |      0 | leds_out[17]
+       61 |       0 |      35 |       24 |      0 |     9 |    0.008 |        0.0 |      0 | leds_out[17]
+    final |       0 |      35 |       24 |      0 |     9 |    0.008 |        0.0 |      5 | leds_out[17]
+---------------------------------------------------------------------------------------------------
+[INFO RSZ-0045] Inserted 18 buffers, 1 to split loads.
+[INFO RSZ-0041] Resized 35 instances.
+[INFO RSZ-0043] Swapped pins on 9 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0046] Found 42 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   WNS   |   TNS   | Endpoint
+---------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |  -0.157 |  -5.442 | _450_/D
+    final |       1 |      79 |            0 |   0.104 |   0.000 | _450_/D
+---------------------------------------------------------------------------
+[INFO RSZ-0032] Inserted 79 hold buffers.
+Placement Analysis
+---------------------------------
+total displacement        910.0 u
+average displacement        1.5 u
+max displacement           17.0 u
+original HPWL           10535.5 u
+legalized HPWL          11680.7 u
+delta HPWL                   11 %
+
+[INFO DPL-0020] Mirrored 205 instances
+[INFO DPL-0021] HPWL before           11680.7 u
+[INFO DPL-0022] HPWL after            11364.5 u
+[INFO DPL-0023] HPWL delta               -2.7 %
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+u_seg.* matched with u_seg0
+u_seg.* matched with u_seg1
+u_seg.* matched with u_seg2
+u_seg.* matched with u_seg3
+Updating metrics…
+Cell type report:                       Count       Area
+  Macro                                     4    6431.51
+  Fill cell                               100     375.36
+  Tap cell                                 93     116.36
+  Clock buffer                              7     140.13
+  Timing Repair Buffer                    144    1257.46
+  Inverter                                 50     187.68
+  Clock inverter                            1      30.03
+  Sequential cell                          42    1107.31
+  Multi-Input combinational cell          182    1564.00
+  Total                                   623   11209.84
+Writing OpenROAD database to '/home/hien/openlane2/designs/top_counter_7_seg/runs/run_opti_10/36-openroad-resizertimingpostcts/top_complex_system.odb'…
+Writing netlist to '/home/hien/openlane2/designs/top_counter_7_seg/runs/run_opti_10/36-openroad-resizertimingpostcts/top_complex_system.nl.v'…
+Writing powered netlist to '/home/hien/openlane2/designs/top_counter_7_seg/runs/run_opti_10/36-openroad-resizertimingpostcts/top_complex_system.pnl.v'…
+Writing layout to '/home/hien/openlane2/designs/top_counter_7_seg/runs/run_opti_10/36-openroad-resizertimingpostcts/top_complex_system.def'…
+Writing timing constraints to '/home/hien/openlane2/designs/top_counter_7_seg/runs/run_opti_10/36-openroad-resizertimingpostcts/top_complex_system.sdc'…

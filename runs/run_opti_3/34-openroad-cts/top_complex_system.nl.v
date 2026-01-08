@@ -1,0 +1,2267 @@
+module top_complex_system (clk,
+    rst,
+    leds_out);
+ input clk;
+ input rst;
+ output [27:0] leds_out;
+
+ wire _000_;
+ wire _001_;
+ wire _002_;
+ wire _003_;
+ wire _004_;
+ wire _005_;
+ wire _006_;
+ wire _007_;
+ wire _008_;
+ wire _009_;
+ wire _010_;
+ wire _011_;
+ wire _012_;
+ wire _013_;
+ wire _014_;
+ wire _015_;
+ wire _016_;
+ wire _017_;
+ wire _018_;
+ wire _019_;
+ wire _020_;
+ wire _021_;
+ wire _022_;
+ wire _023_;
+ wire _024_;
+ wire _025_;
+ wire _026_;
+ wire _027_;
+ wire _028_;
+ wire _029_;
+ wire _030_;
+ wire _031_;
+ wire _032_;
+ wire _033_;
+ wire _034_;
+ wire _035_;
+ wire _036_;
+ wire _037_;
+ wire _038_;
+ wire _039_;
+ wire _040_;
+ wire _041_;
+ wire _042_;
+ wire _043_;
+ wire _044_;
+ wire _045_;
+ wire _046_;
+ wire _047_;
+ wire _048_;
+ wire _049_;
+ wire _050_;
+ wire _051_;
+ wire _052_;
+ wire _053_;
+ wire _054_;
+ wire _055_;
+ wire _056_;
+ wire _057_;
+ wire _058_;
+ wire _059_;
+ wire _060_;
+ wire _061_;
+ wire _062_;
+ wire _063_;
+ wire _064_;
+ wire _065_;
+ wire _066_;
+ wire _067_;
+ wire _068_;
+ wire _069_;
+ wire _070_;
+ wire _071_;
+ wire _072_;
+ wire _073_;
+ wire _074_;
+ wire _075_;
+ wire _076_;
+ wire _077_;
+ wire _078_;
+ wire _079_;
+ wire _080_;
+ wire _081_;
+ wire _082_;
+ wire _083_;
+ wire _084_;
+ wire _085_;
+ wire _086_;
+ wire _087_;
+ wire _088_;
+ wire _089_;
+ wire _090_;
+ wire _091_;
+ wire _092_;
+ wire _093_;
+ wire _094_;
+ wire _095_;
+ wire _096_;
+ wire _097_;
+ wire _098_;
+ wire _099_;
+ wire _100_;
+ wire _101_;
+ wire _102_;
+ wire _103_;
+ wire _104_;
+ wire _105_;
+ wire _106_;
+ wire _107_;
+ wire _108_;
+ wire _109_;
+ wire _110_;
+ wire _111_;
+ wire _112_;
+ wire _113_;
+ wire _114_;
+ wire _115_;
+ wire _116_;
+ wire _117_;
+ wire _118_;
+ wire _119_;
+ wire _120_;
+ wire _121_;
+ wire _122_;
+ wire _123_;
+ wire _124_;
+ wire _125_;
+ wire _126_;
+ wire _127_;
+ wire _128_;
+ wire _129_;
+ wire _130_;
+ wire _131_;
+ wire _132_;
+ wire _133_;
+ wire _134_;
+ wire _135_;
+ wire _136_;
+ wire _137_;
+ wire _138_;
+ wire _139_;
+ wire _140_;
+ wire _141_;
+ wire _142_;
+ wire _143_;
+ wire _144_;
+ wire _145_;
+ wire _146_;
+ wire _147_;
+ wire _148_;
+ wire _149_;
+ wire _150_;
+ wire _151_;
+ wire _152_;
+ wire _153_;
+ wire _154_;
+ wire _155_;
+ wire _156_;
+ wire _157_;
+ wire _158_;
+ wire _159_;
+ wire _160_;
+ wire _161_;
+ wire _162_;
+ wire _163_;
+ wire _164_;
+ wire _165_;
+ wire _166_;
+ wire _167_;
+ wire _168_;
+ wire _169_;
+ wire _170_;
+ wire _171_;
+ wire _172_;
+ wire _173_;
+ wire _174_;
+ wire _175_;
+ wire _176_;
+ wire _177_;
+ wire _178_;
+ wire _179_;
+ wire _180_;
+ wire _181_;
+ wire _182_;
+ wire _183_;
+ wire _184_;
+ wire _185_;
+ wire _186_;
+ wire _187_;
+ wire _188_;
+ wire _189_;
+ wire _190_;
+ wire _191_;
+ wire _192_;
+ wire _193_;
+ wire _194_;
+ wire _195_;
+ wire _196_;
+ wire _197_;
+ wire _198_;
+ wire _199_;
+ wire _200_;
+ wire _201_;
+ wire _202_;
+ wire _203_;
+ wire _204_;
+ wire _205_;
+ wire _206_;
+ wire _207_;
+ wire _208_;
+ wire _209_;
+ wire _210_;
+ wire _211_;
+ wire _212_;
+ wire _213_;
+ wire _214_;
+ wire _215_;
+ wire \display_value[0] ;
+ wire \display_value[10] ;
+ wire \display_value[11] ;
+ wire \display_value[12] ;
+ wire \display_value[13] ;
+ wire \display_value[14] ;
+ wire \display_value[15] ;
+ wire \display_value[1] ;
+ wire \display_value[2] ;
+ wire \display_value[3] ;
+ wire \display_value[4] ;
+ wire \display_value[5] ;
+ wire \display_value[6] ;
+ wire \display_value[7] ;
+ wire \display_value[8] ;
+ wire \display_value[9] ;
+ wire \lfsr_data[0] ;
+ wire \lfsr_data[10] ;
+ wire \lfsr_data[11] ;
+ wire \lfsr_data[12] ;
+ wire \lfsr_data[13] ;
+ wire \lfsr_data[14] ;
+ wire \lfsr_data[15] ;
+ wire \lfsr_data[1] ;
+ wire \lfsr_data[2] ;
+ wire \lfsr_data[3] ;
+ wire \lfsr_data[4] ;
+ wire \lfsr_data[5] ;
+ wire \lfsr_data[6] ;
+ wire \lfsr_data[7] ;
+ wire \lfsr_data[8] ;
+ wire \lfsr_data[9] ;
+ wire \mode_counter[0] ;
+ wire \mode_counter[1] ;
+ wire \prescaler[0] ;
+ wire \prescaler[10] ;
+ wire \prescaler[11] ;
+ wire \prescaler[12] ;
+ wire \prescaler[13] ;
+ wire \prescaler[14] ;
+ wire \prescaler[15] ;
+ wire \prescaler[16] ;
+ wire \prescaler[17] ;
+ wire \prescaler[18] ;
+ wire \prescaler[19] ;
+ wire \prescaler[1] ;
+ wire \prescaler[20] ;
+ wire \prescaler[21] ;
+ wire \prescaler[22] ;
+ wire \prescaler[23] ;
+ wire \prescaler[2] ;
+ wire \prescaler[3] ;
+ wire \prescaler[4] ;
+ wire \prescaler[5] ;
+ wire \prescaler[6] ;
+ wire \prescaler[7] ;
+ wire \prescaler[8] ;
+ wire \prescaler[9] ;
+ wire net1;
+ wire net2;
+ wire net3;
+ wire net4;
+ wire net5;
+ wire net6;
+ wire net7;
+ wire net8;
+ wire net9;
+ wire net10;
+ wire net11;
+ wire net12;
+ wire net13;
+ wire net14;
+ wire net15;
+ wire net16;
+ wire net17;
+ wire net18;
+ wire net19;
+ wire net20;
+ wire net21;
+ wire net22;
+ wire net23;
+ wire net24;
+ wire net25;
+ wire net26;
+ wire net27;
+ wire net28;
+ wire net29;
+ wire net30;
+ wire net31;
+ wire net32;
+ wire net33;
+ wire net34;
+ wire net35;
+ wire net36;
+ wire net37;
+ wire net38;
+ wire net39;
+ wire net40;
+ wire net41;
+ wire net42;
+ wire net43;
+ wire net44;
+ wire net45;
+ wire net46;
+ wire clknet_0_clk;
+ wire clknet_2_0__leaf_clk;
+ wire clknet_2_1__leaf_clk;
+ wire clknet_2_2__leaf_clk;
+ wire clknet_2_3__leaf_clk;
+
+ sky130_fd_sc_hd__inv_2 _216_ (.A(\lfsr_data[14] ),
+    .Y(_084_));
+ sky130_fd_sc_hd__inv_2 _217_ (.A(\lfsr_data[13] ),
+    .Y(_085_));
+ sky130_fd_sc_hd__inv_2 _218_ (.A(\lfsr_data[12] ),
+    .Y(_086_));
+ sky130_fd_sc_hd__inv_2 _219_ (.A(\lfsr_data[10] ),
+    .Y(_087_));
+ sky130_fd_sc_hd__inv_2 _220_ (.A(\lfsr_data[9] ),
+    .Y(_088_));
+ sky130_fd_sc_hd__inv_2 _221_ (.A(\lfsr_data[8] ),
+    .Y(_089_));
+ sky130_fd_sc_hd__inv_2 _222_ (.A(\mode_counter[1] ),
+    .Y(_090_));
+ sky130_fd_sc_hd__inv_2 _223_ (.A(\prescaler[0] ),
+    .Y(_000_));
+ sky130_fd_sc_hd__inv_2 _224_ (.A(net46),
+    .Y(_024_));
+ sky130_fd_sc_hd__and3_1 _225_ (.A(\prescaler[0] ),
+    .B(\prescaler[1] ),
+    .C(\prescaler[2] ),
+    .X(_091_));
+ sky130_fd_sc_hd__and3_1 _226_ (.A(\prescaler[0] ),
+    .B(\prescaler[1] ),
+    .C(\prescaler[3] ),
+    .X(_092_));
+ sky130_fd_sc_hd__nand3_1 _227_ (.A(\prescaler[0] ),
+    .B(\prescaler[1] ),
+    .C(\prescaler[3] ),
+    .Y(_093_));
+ sky130_fd_sc_hd__nand3_1 _228_ (.A(\prescaler[2] ),
+    .B(\prescaler[4] ),
+    .C(_092_),
+    .Y(_094_));
+ sky130_fd_sc_hd__nand3_1 _229_ (.A(\prescaler[2] ),
+    .B(\prescaler[5] ),
+    .C(\prescaler[4] ),
+    .Y(_095_));
+ sky130_fd_sc_hd__nor2_2 _230_ (.A(_093_),
+    .B(_095_),
+    .Y(_096_));
+ sky130_fd_sc_hd__and2_1 _231_ (.A(\prescaler[7] ),
+    .B(\prescaler[6] ),
+    .X(_097_));
+ sky130_fd_sc_hd__nand2_1 _232_ (.A(\prescaler[7] ),
+    .B(\prescaler[6] ),
+    .Y(_098_));
+ sky130_fd_sc_hd__nand4_1 _233_ (.A(\prescaler[9] ),
+    .B(\prescaler[8] ),
+    .C(\prescaler[11] ),
+    .D(\prescaler[10] ),
+    .Y(_099_));
+ sky130_fd_sc_hd__nor2_1 _234_ (.A(_098_),
+    .B(_099_),
+    .Y(_100_));
+ sky130_fd_sc_hd__nor4_1 _235_ (.A(_093_),
+    .B(_095_),
+    .C(_098_),
+    .D(_099_),
+    .Y(_101_));
+ sky130_fd_sc_hd__and4_2 _236_ (.A(\prescaler[13] ),
+    .B(\prescaler[12] ),
+    .C(\prescaler[15] ),
+    .D(\prescaler[14] ),
+    .X(_102_));
+ sky130_fd_sc_hd__and3_4 _237_ (.A(_096_),
+    .B(_100_),
+    .C(_102_),
+    .X(_103_));
+ sky130_fd_sc_hd__and4_4 _238_ (.A(\prescaler[17] ),
+    .B(\prescaler[16] ),
+    .C(\prescaler[19] ),
+    .D(\prescaler[18] ),
+    .X(_104_));
+ sky130_fd_sc_hd__and3_1 _239_ (.A(net41),
+    .B(_102_),
+    .C(_104_),
+    .X(_105_));
+ sky130_fd_sc_hd__nand4_2 _240_ (.A(_096_),
+    .B(_100_),
+    .C(_102_),
+    .D(_104_),
+    .Y(_106_));
+ sky130_fd_sc_hd__nand2_1 _241_ (.A(\prescaler[21] ),
+    .B(\prescaler[20] ),
+    .Y(_107_));
+ sky130_fd_sc_hd__and3_2 _242_ (.A(\prescaler[21] ),
+    .B(\prescaler[20] ),
+    .C(\prescaler[22] ),
+    .X(_108_));
+ sky130_fd_sc_hd__and4_4 _243_ (.A(\prescaler[21] ),
+    .B(\prescaler[20] ),
+    .C(\prescaler[22] ),
+    .D(\prescaler[23] ),
+    .X(_109_));
+ sky130_fd_sc_hd__nand2_8 _244_ (.A(\prescaler[23] ),
+    .B(_108_),
+    .Y(_110_));
+ sky130_fd_sc_hd__nor2_1 _245_ (.A(net37),
+    .B(_110_),
+    .Y(_111_));
+ sky130_fd_sc_hd__a31o_1 _246_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[15] ),
+    .X(_112_));
+ sky130_fd_sc_hd__o31a_1 _247_ (.A1(\lfsr_data[14] ),
+    .A2(_106_),
+    .A3(_110_),
+    .B1(_112_),
+    .X(_083_));
+ sky130_fd_sc_hd__a31o_1 _248_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[14] ),
+    .X(_113_));
+ sky130_fd_sc_hd__o31a_1 _249_ (.A1(\lfsr_data[13] ),
+    .A2(_106_),
+    .A3(_110_),
+    .B1(_113_),
+    .X(_082_));
+ sky130_fd_sc_hd__a31o_1 _250_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[13] ),
+    .X(_114_));
+ sky130_fd_sc_hd__o31a_1 _251_ (.A1(\lfsr_data[12] ),
+    .A2(_106_),
+    .A3(_110_),
+    .B1(_114_),
+    .X(_081_));
+ sky130_fd_sc_hd__a31o_1 _252_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[12] ),
+    .X(_115_));
+ sky130_fd_sc_hd__o31a_1 _253_ (.A1(\lfsr_data[11] ),
+    .A2(net38),
+    .A3(_110_),
+    .B1(_115_),
+    .X(_080_));
+ sky130_fd_sc_hd__a31o_1 _254_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[11] ),
+    .X(_116_));
+ sky130_fd_sc_hd__o31a_1 _255_ (.A1(\lfsr_data[10] ),
+    .A2(net38),
+    .A3(_110_),
+    .B1(_116_),
+    .X(_079_));
+ sky130_fd_sc_hd__a31o_1 _256_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[10] ),
+    .X(_117_));
+ sky130_fd_sc_hd__o31a_1 _257_ (.A1(\lfsr_data[9] ),
+    .A2(net38),
+    .A3(_110_),
+    .B1(_117_),
+    .X(_078_));
+ sky130_fd_sc_hd__a31o_1 _258_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[9] ),
+    .X(_118_));
+ sky130_fd_sc_hd__o31a_1 _259_ (.A1(\lfsr_data[8] ),
+    .A2(net37),
+    .A3(_110_),
+    .B1(_118_),
+    .X(_077_));
+ sky130_fd_sc_hd__a31o_1 _260_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[8] ),
+    .X(_119_));
+ sky130_fd_sc_hd__o31a_1 _261_ (.A1(\lfsr_data[7] ),
+    .A2(net38),
+    .A3(_110_),
+    .B1(_119_),
+    .X(_076_));
+ sky130_fd_sc_hd__a31o_1 _262_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[7] ),
+    .X(_120_));
+ sky130_fd_sc_hd__o31a_1 _263_ (.A1(\lfsr_data[6] ),
+    .A2(_106_),
+    .A3(_110_),
+    .B1(_120_),
+    .X(_075_));
+ sky130_fd_sc_hd__a31o_1 _264_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[6] ),
+    .X(_121_));
+ sky130_fd_sc_hd__o31a_1 _265_ (.A1(\lfsr_data[5] ),
+    .A2(net38),
+    .A3(_110_),
+    .B1(_121_),
+    .X(_074_));
+ sky130_fd_sc_hd__a31o_1 _266_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[5] ),
+    .X(_122_));
+ sky130_fd_sc_hd__o31a_1 _267_ (.A1(\lfsr_data[4] ),
+    .A2(net38),
+    .A3(_110_),
+    .B1(_122_),
+    .X(_073_));
+ sky130_fd_sc_hd__a31o_1 _268_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[4] ),
+    .X(_123_));
+ sky130_fd_sc_hd__o31a_1 _269_ (.A1(\lfsr_data[3] ),
+    .A2(net38),
+    .A3(_110_),
+    .B1(_123_),
+    .X(_072_));
+ sky130_fd_sc_hd__a31o_1 _270_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[3] ),
+    .X(_124_));
+ sky130_fd_sc_hd__o31a_1 _271_ (.A1(\lfsr_data[2] ),
+    .A2(net38),
+    .A3(_110_),
+    .B1(_124_),
+    .X(_071_));
+ sky130_fd_sc_hd__a31o_1 _272_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[2] ),
+    .X(_125_));
+ sky130_fd_sc_hd__o31a_1 _273_ (.A1(\lfsr_data[1] ),
+    .A2(net37),
+    .A3(_110_),
+    .B1(_125_),
+    .X(_070_));
+ sky130_fd_sc_hd__a31o_1 _274_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_109_),
+    .B1(\lfsr_data[1] ),
+    .X(_126_));
+ sky130_fd_sc_hd__o31a_1 _275_ (.A1(\lfsr_data[0] ),
+    .A2(net37),
+    .A3(_110_),
+    .B1(_126_),
+    .X(_069_));
+ sky130_fd_sc_hd__o21ai_1 _276_ (.A1(net37),
+    .A2(_110_),
+    .B1(\lfsr_data[0] ),
+    .Y(_127_));
+ sky130_fd_sc_hd__nor2_1 _277_ (.A(_085_),
+    .B(_086_),
+    .Y(_128_));
+ sky130_fd_sc_hd__nand2_1 _278_ (.A(\lfsr_data[13] ),
+    .B(\lfsr_data[12] ),
+    .Y(_129_));
+ sky130_fd_sc_hd__nor2_1 _279_ (.A(\lfsr_data[13] ),
+    .B(\lfsr_data[12] ),
+    .Y(_130_));
+ sky130_fd_sc_hd__or2_1 _280_ (.A(\lfsr_data[15] ),
+    .B(\lfsr_data[10] ),
+    .X(_131_));
+ sky130_fd_sc_hd__nand2_1 _281_ (.A(\lfsr_data[15] ),
+    .B(\lfsr_data[10] ),
+    .Y(_132_));
+ sky130_fd_sc_hd__a211oi_1 _282_ (.A1(_131_),
+    .A2(_132_),
+    .B1(_128_),
+    .C1(_130_),
+    .Y(_133_));
+ sky130_fd_sc_hd__o211a_1 _283_ (.A1(_128_),
+    .A2(_130_),
+    .B1(_131_),
+    .C1(_132_),
+    .X(_134_));
+ sky130_fd_sc_hd__o21ai_1 _284_ (.A1(_133_),
+    .A2(_134_),
+    .B1(_109_),
+    .Y(_135_));
+ sky130_fd_sc_hd__o21ai_1 _285_ (.A1(net37),
+    .A2(_135_),
+    .B1(_127_),
+    .Y(_068_));
+ sky130_fd_sc_hd__nand4_1 _286_ (.A(\mode_counter[0] ),
+    .B(_103_),
+    .C(_104_),
+    .D(_109_),
+    .Y(_136_));
+ sky130_fd_sc_hd__nor2_1 _287_ (.A(\mode_counter[1] ),
+    .B(net37),
+    .Y(_137_));
+ sky130_fd_sc_hd__a32o_1 _288_ (.A1(\mode_counter[0] ),
+    .A2(_109_),
+    .A3(_137_),
+    .B1(_136_),
+    .B2(\mode_counter[1] ),
+    .X(_067_));
+ sky130_fd_sc_hd__xor2_1 _289_ (.A(\mode_counter[0] ),
+    .B(_111_),
+    .X(_066_));
+ sky130_fd_sc_hd__and2_4 _290_ (.A(\mode_counter[1] ),
+    .B(\mode_counter[0] ),
+    .X(_138_));
+ sky130_fd_sc_hd__nor2_1 _291_ (.A(\mode_counter[0] ),
+    .B(_090_),
+    .Y(_139_));
+ sky130_fd_sc_hd__nor3_1 _292_ (.A(\lfsr_data[0] ),
+    .B(\mode_counter[0] ),
+    .C(_090_),
+    .Y(_140_));
+ sky130_fd_sc_hd__a221o_4 _293_ (.A1(\lfsr_data[0] ),
+    .A2(_090_),
+    .B1(_138_),
+    .B2(\lfsr_data[8] ),
+    .C1(_140_),
+    .X(\display_value[0] ));
+ sky130_fd_sc_hd__nor3_1 _294_ (.A(\lfsr_data[1] ),
+    .B(\mode_counter[0] ),
+    .C(_090_),
+    .Y(_141_));
+ sky130_fd_sc_hd__a221o_4 _295_ (.A1(\lfsr_data[1] ),
+    .A2(_090_),
+    .B1(_138_),
+    .B2(\lfsr_data[9] ),
+    .C1(_141_),
+    .X(\display_value[1] ));
+ sky130_fd_sc_hd__and3_1 _296_ (.A(\lfsr_data[10] ),
+    .B(\mode_counter[1] ),
+    .C(\mode_counter[0] ),
+    .X(_142_));
+ sky130_fd_sc_hd__nor2_4 _297_ (.A(\mode_counter[1] ),
+    .B(\mode_counter[0] ),
+    .Y(_143_));
+ sky130_fd_sc_hd__nor2_1 _298_ (.A(_138_),
+    .B(_143_),
+    .Y(_144_));
+ sky130_fd_sc_hd__nor3_1 _299_ (.A(\lfsr_data[2] ),
+    .B(_138_),
+    .C(_143_),
+    .Y(_145_));
+ sky130_fd_sc_hd__a211o_4 _300_ (.A1(\lfsr_data[2] ),
+    .A2(_143_),
+    .B1(_145_),
+    .C1(_142_),
+    .X(\display_value[2] ));
+ sky130_fd_sc_hd__and3_1 _301_ (.A(\lfsr_data[11] ),
+    .B(\mode_counter[1] ),
+    .C(\mode_counter[0] ),
+    .X(_146_));
+ sky130_fd_sc_hd__mux2_1 _302_ (.A0(_139_),
+    .A1(_143_),
+    .S(\lfsr_data[3] ),
+    .X(_147_));
+ sky130_fd_sc_hd__nand2_2 _303_ (.A(\lfsr_data[3] ),
+    .B(\lfsr_data[2] ),
+    .Y(_148_));
+ sky130_fd_sc_hd__and2_1 _304_ (.A(_090_),
+    .B(\mode_counter[0] ),
+    .X(_149_));
+ sky130_fd_sc_hd__o211a_1 _305_ (.A1(\lfsr_data[3] ),
+    .A2(\lfsr_data[2] ),
+    .B1(\mode_counter[0] ),
+    .C1(_090_),
+    .X(_150_));
+ sky130_fd_sc_hd__a211o_4 _306_ (.A1(_148_),
+    .A2(_150_),
+    .B1(_146_),
+    .C1(_147_),
+    .X(\display_value[3] ));
+ sky130_fd_sc_hd__a21oi_1 _307_ (.A1(_148_),
+    .A2(\mode_counter[0] ),
+    .B1(\mode_counter[1] ),
+    .Y(_151_));
+ sky130_fd_sc_hd__a211oi_1 _308_ (.A1(\mode_counter[1] ),
+    .A2(\mode_counter[0] ),
+    .B1(net39),
+    .C1(\lfsr_data[4] ),
+    .Y(_152_));
+ sky130_fd_sc_hd__a221o_4 _309_ (.A1(\lfsr_data[12] ),
+    .A2(_138_),
+    .B1(net39),
+    .B2(\lfsr_data[4] ),
+    .C1(_152_),
+    .X(\display_value[4] ));
+ sky130_fd_sc_hd__a21o_1 _310_ (.A1(\lfsr_data[4] ),
+    .A2(_090_),
+    .B1(_151_),
+    .X(_153_));
+ sky130_fd_sc_hd__a22oi_1 _311_ (.A1(\lfsr_data[13] ),
+    .A2(_138_),
+    .B1(_153_),
+    .B2(\lfsr_data[5] ),
+    .Y(_154_));
+ sky130_fd_sc_hd__o31ai_1 _312_ (.A1(\lfsr_data[5] ),
+    .A2(_138_),
+    .A3(_153_),
+    .B1(_154_),
+    .Y(\display_value[5] ));
+ sky130_fd_sc_hd__nor2_1 _313_ (.A(\lfsr_data[5] ),
+    .B(\lfsr_data[4] ),
+    .Y(_155_));
+ sky130_fd_sc_hd__a211oi_1 _314_ (.A1(\lfsr_data[3] ),
+    .A2(\lfsr_data[2] ),
+    .B1(\lfsr_data[5] ),
+    .C1(\lfsr_data[4] ),
+    .Y(_156_));
+ sky130_fd_sc_hd__nand2_1 _315_ (.A(_155_),
+    .B(_148_),
+    .Y(_157_));
+ sky130_fd_sc_hd__nand2_1 _316_ (.A(\lfsr_data[6] ),
+    .B(\mode_counter[1] ),
+    .Y(_158_));
+ sky130_fd_sc_hd__a2111oi_1 _317_ (.A1(_156_),
+    .A2(_090_),
+    .B1(\lfsr_data[6] ),
+    .C1(_138_),
+    .D1(_143_),
+    .Y(_159_));
+ sky130_fd_sc_hd__a31oi_4 _318_ (.A1(_157_),
+    .A2(\mode_counter[0] ),
+    .A3(\lfsr_data[6] ),
+    .B1(\mode_counter[1] ),
+    .Y(_160_));
+ sky130_fd_sc_hd__a221o_4 _319_ (.A1(\lfsr_data[14] ),
+    .A2(_138_),
+    .B1(_160_),
+    .B2(\lfsr_data[6] ),
+    .C1(_159_),
+    .X(\display_value[6] ));
+ sky130_fd_sc_hd__nor4_1 _320_ (.A(\lfsr_data[7] ),
+    .B(_138_),
+    .C(_143_),
+    .D(_160_),
+    .Y(_161_));
+ sky130_fd_sc_hd__a221o_4 _321_ (.A1(\lfsr_data[15] ),
+    .A2(_138_),
+    .B1(_160_),
+    .B2(\lfsr_data[7] ),
+    .C1(_161_),
+    .X(\display_value[7] ));
+ sky130_fd_sc_hd__nand3_1 _322_ (.A(\lfsr_data[8] ),
+    .B(\lfsr_data[7] ),
+    .C(\lfsr_data[6] ),
+    .Y(_162_));
+ sky130_fd_sc_hd__a21oi_2 _323_ (.A1(_155_),
+    .A2(_148_),
+    .B1(_162_),
+    .Y(_163_));
+ sky130_fd_sc_hd__a211o_2 _324_ (.A1(\mode_counter[0] ),
+    .A2(_163_),
+    .B1(_089_),
+    .C1(\mode_counter[1] ),
+    .X(_164_));
+ sky130_fd_sc_hd__a41o_1 _325_ (.A1(_157_),
+    .A2(_149_),
+    .A3(\lfsr_data[6] ),
+    .A4(\lfsr_data[7] ),
+    .B1(net40),
+    .X(_165_));
+ sky130_fd_sc_hd__a22oi_4 _326_ (.A1(\lfsr_data[0] ),
+    .A2(_138_),
+    .B1(_165_),
+    .B2(_089_),
+    .Y(_166_));
+ sky130_fd_sc_hd__nand2_8 _327_ (.A(_166_),
+    .B(_164_),
+    .Y(\display_value[8] ));
+ sky130_fd_sc_hd__a21o_1 _328_ (.A1(_163_),
+    .A2(_090_),
+    .B1(_143_),
+    .X(_167_));
+ sky130_fd_sc_hd__a22oi_1 _329_ (.A1(\lfsr_data[1] ),
+    .A2(_138_),
+    .B1(_167_),
+    .B2(\lfsr_data[9] ),
+    .Y(_168_));
+ sky130_fd_sc_hd__o31ai_1 _330_ (.A1(\lfsr_data[9] ),
+    .A2(_138_),
+    .A3(_167_),
+    .B1(_168_),
+    .Y(\display_value[9] ));
+ sky130_fd_sc_hd__o21ai_1 _331_ (.A1(_162_),
+    .A2(net45),
+    .B1(_088_),
+    .Y(_169_));
+ sky130_fd_sc_hd__o311a_1 _332_ (.A1(\lfsr_data[9] ),
+    .A2(\mode_counter[1] ),
+    .A3(_163_),
+    .B1(_144_),
+    .C1(_087_),
+    .X(_170_));
+ sky130_fd_sc_hd__a31oi_2 _333_ (.A1(_169_),
+    .A2(\mode_counter[0] ),
+    .A3(\lfsr_data[10] ),
+    .B1(\mode_counter[1] ),
+    .Y(_171_));
+ sky130_fd_sc_hd__a221o_4 _334_ (.A1(\lfsr_data[2] ),
+    .A2(_138_),
+    .B1(_171_),
+    .B2(\lfsr_data[10] ),
+    .C1(_170_),
+    .X(\display_value[10] ));
+ sky130_fd_sc_hd__a22oi_1 _335_ (.A1(\lfsr_data[3] ),
+    .A2(_138_),
+    .B1(_171_),
+    .B2(\lfsr_data[11] ),
+    .Y(_172_));
+ sky130_fd_sc_hd__o31ai_1 _336_ (.A1(\lfsr_data[11] ),
+    .A2(_138_),
+    .A3(_171_),
+    .B1(_172_),
+    .Y(\display_value[11] ));
+ sky130_fd_sc_hd__nand2_1 _337_ (.A(\lfsr_data[4] ),
+    .B(\mode_counter[1] ),
+    .Y(_173_));
+ sky130_fd_sc_hd__a22o_1 _338_ (.A1(\mode_counter[0] ),
+    .A2(_173_),
+    .B1(net40),
+    .B2(\lfsr_data[12] ),
+    .X(_174_));
+ sky130_fd_sc_hd__nand2_1 _339_ (.A(\lfsr_data[11] ),
+    .B(\lfsr_data[10] ),
+    .Y(_175_));
+ sky130_fd_sc_hd__o21bai_1 _340_ (.A1(\lfsr_data[9] ),
+    .A2(_163_),
+    .B1_N(_175_),
+    .Y(_176_));
+ sky130_fd_sc_hd__a21boi_1 _341_ (.A1(_176_),
+    .A2(\lfsr_data[12] ),
+    .B1_N(_149_),
+    .Y(_177_));
+ sky130_fd_sc_hd__o21ai_1 _342_ (.A1(\lfsr_data[12] ),
+    .A2(_176_),
+    .B1(_177_),
+    .Y(_178_));
+ sky130_fd_sc_hd__a22oi_1 _343_ (.A1(_143_),
+    .A2(_086_),
+    .B1(_178_),
+    .B2(_174_),
+    .Y(\display_value[12] ));
+ sky130_fd_sc_hd__nand2_1 _344_ (.A(\lfsr_data[5] ),
+    .B(\mode_counter[1] ),
+    .Y(_179_));
+ sky130_fd_sc_hd__a22o_1 _345_ (.A1(\mode_counter[0] ),
+    .A2(_179_),
+    .B1(net40),
+    .B2(\lfsr_data[13] ),
+    .X(_180_));
+ sky130_fd_sc_hd__and3_1 _346_ (.A(\lfsr_data[13] ),
+    .B(\lfsr_data[11] ),
+    .C(\lfsr_data[10] ),
+    .X(_181_));
+ sky130_fd_sc_hd__o21a_1 _347_ (.A1(\lfsr_data[9] ),
+    .A2(_163_),
+    .B1(_181_),
+    .X(_182_));
+ sky130_fd_sc_hd__nand4_1 _348_ (.A(_086_),
+    .B(\lfsr_data[11] ),
+    .C(\lfsr_data[10] ),
+    .D(\lfsr_data[13] ),
+    .Y(_183_));
+ sky130_fd_sc_hd__o21bai_1 _349_ (.A1(\lfsr_data[9] ),
+    .A2(_163_),
+    .B1_N(_183_),
+    .Y(_184_));
+ sky130_fd_sc_hd__a21oi_1 _350_ (.A1(_176_),
+    .A2(_130_),
+    .B1(\mode_counter[1] ),
+    .Y(_185_));
+ sky130_fd_sc_hd__o211ai_1 _351_ (.A1(_085_),
+    .A2(_086_),
+    .B1(_184_),
+    .C1(_185_),
+    .Y(_186_));
+ sky130_fd_sc_hd__a22oi_1 _352_ (.A1(_143_),
+    .A2(_085_),
+    .B1(_186_),
+    .B2(_180_),
+    .Y(\display_value[13] ));
+ sky130_fd_sc_hd__a22o_1 _353_ (.A1(\mode_counter[0] ),
+    .A2(_158_),
+    .B1(net40),
+    .B2(\lfsr_data[14] ),
+    .X(_187_));
+ sky130_fd_sc_hd__o211ai_1 _354_ (.A1(_085_),
+    .A2(_086_),
+    .B1(_184_),
+    .C1(_084_),
+    .Y(_188_));
+ sky130_fd_sc_hd__a21oi_1 _355_ (.A1(_129_),
+    .A2(_184_),
+    .B1(_084_),
+    .Y(_189_));
+ sky130_fd_sc_hd__o21ai_1 _356_ (.A1(_128_),
+    .A2(_182_),
+    .B1(\lfsr_data[14] ),
+    .Y(_190_));
+ sky130_fd_sc_hd__nand3_1 _357_ (.A(_190_),
+    .B(_149_),
+    .C(_188_),
+    .Y(_191_));
+ sky130_fd_sc_hd__a22oi_1 _358_ (.A1(_143_),
+    .A2(_084_),
+    .B1(_191_),
+    .B2(_187_),
+    .Y(\display_value[14] ));
+ sky130_fd_sc_hd__o211ai_1 _359_ (.A1(_128_),
+    .A2(_182_),
+    .B1(\lfsr_data[14] ),
+    .C1(\mode_counter[0] ),
+    .Y(_192_));
+ sky130_fd_sc_hd__nand3_1 _360_ (.A(_192_),
+    .B(\lfsr_data[15] ),
+    .C(_090_),
+    .Y(_193_));
+ sky130_fd_sc_hd__nand2_1 _361_ (.A(\lfsr_data[7] ),
+    .B(_138_),
+    .Y(_194_));
+ sky130_fd_sc_hd__or3_1 _362_ (.A(\lfsr_data[15] ),
+    .B(_138_),
+    .C(_143_),
+    .X(_195_));
+ sky130_fd_sc_hd__o21bai_1 _363_ (.A1(\mode_counter[1] ),
+    .A2(_189_),
+    .B1_N(_195_),
+    .Y(_196_));
+ sky130_fd_sc_hd__nand3_1 _364_ (.A(_193_),
+    .B(_194_),
+    .C(_196_),
+    .Y(\display_value[15] ));
+ sky130_fd_sc_hd__xor2_1 _365_ (.A(\prescaler[0] ),
+    .B(\prescaler[1] ),
+    .X(_011_));
+ sky130_fd_sc_hd__a21oi_1 _366_ (.A1(\prescaler[0] ),
+    .A2(\prescaler[1] ),
+    .B1(\prescaler[2] ),
+    .Y(_197_));
+ sky130_fd_sc_hd__nor2_1 _367_ (.A(_091_),
+    .B(_197_),
+    .Y(_016_));
+ sky130_fd_sc_hd__a31o_1 _368_ (.A1(\prescaler[0] ),
+    .A2(\prescaler[1] ),
+    .A3(\prescaler[2] ),
+    .B1(\prescaler[3] ),
+    .X(_198_));
+ sky130_fd_sc_hd__a21boi_1 _369_ (.A1(\prescaler[2] ),
+    .A2(_092_),
+    .B1_N(_198_),
+    .Y(_017_));
+ sky130_fd_sc_hd__a41o_1 _370_ (.A1(\prescaler[0] ),
+    .A2(\prescaler[1] ),
+    .A3(\prescaler[3] ),
+    .A4(\prescaler[2] ),
+    .B1(\prescaler[4] ),
+    .X(_199_));
+ sky130_fd_sc_hd__and2_1 _371_ (.A(_094_),
+    .B(_199_),
+    .X(_018_));
+ sky130_fd_sc_hd__a31oi_1 _372_ (.A1(\prescaler[3] ),
+    .A2(\prescaler[4] ),
+    .A3(_091_),
+    .B1(\prescaler[5] ),
+    .Y(_200_));
+ sky130_fd_sc_hd__nor2_1 _373_ (.A(_096_),
+    .B(_200_),
+    .Y(_019_));
+ sky130_fd_sc_hd__a41o_1 _374_ (.A1(\prescaler[2] ),
+    .A2(\prescaler[5] ),
+    .A3(\prescaler[4] ),
+    .A4(_092_),
+    .B1(\prescaler[6] ),
+    .X(_201_));
+ sky130_fd_sc_hd__nand2_1 _375_ (.A(\prescaler[6] ),
+    .B(_096_),
+    .Y(_202_));
+ sky130_fd_sc_hd__and2_1 _376_ (.A(_201_),
+    .B(_202_),
+    .X(_020_));
+ sky130_fd_sc_hd__xnor2_1 _377_ (.A(\prescaler[7] ),
+    .B(_202_),
+    .Y(_021_));
+ sky130_fd_sc_hd__a21oi_1 _378_ (.A1(_096_),
+    .A2(_097_),
+    .B1(\prescaler[8] ),
+    .Y(_203_));
+ sky130_fd_sc_hd__and3_1 _379_ (.A(\prescaler[8] ),
+    .B(_096_),
+    .C(_097_),
+    .X(_204_));
+ sky130_fd_sc_hd__nor2_1 _380_ (.A(_203_),
+    .B(_204_),
+    .Y(_022_));
+ sky130_fd_sc_hd__xor2_1 _381_ (.A(\prescaler[9] ),
+    .B(_204_),
+    .X(_023_));
+ sky130_fd_sc_hd__a21oi_1 _382_ (.A1(\prescaler[9] ),
+    .A2(_204_),
+    .B1(\prescaler[10] ),
+    .Y(_205_));
+ sky130_fd_sc_hd__and3_1 _383_ (.A(\prescaler[9] ),
+    .B(\prescaler[10] ),
+    .C(_204_),
+    .X(_206_));
+ sky130_fd_sc_hd__nor2_1 _384_ (.A(_205_),
+    .B(_206_),
+    .Y(_001_));
+ sky130_fd_sc_hd__o21ba_1 _385_ (.A1(\prescaler[11] ),
+    .A2(_206_),
+    .B1_N(_101_),
+    .X(_002_));
+ sky130_fd_sc_hd__xor2_1 _386_ (.A(\prescaler[12] ),
+    .B(net43),
+    .X(_003_));
+ sky130_fd_sc_hd__a21oi_1 _387_ (.A1(\prescaler[12] ),
+    .A2(net44),
+    .B1(\prescaler[13] ),
+    .Y(_207_));
+ sky130_fd_sc_hd__and3_1 _388_ (.A(\prescaler[13] ),
+    .B(\prescaler[12] ),
+    .C(net42),
+    .X(_208_));
+ sky130_fd_sc_hd__nor2_1 _389_ (.A(_207_),
+    .B(_208_),
+    .Y(_004_));
+ sky130_fd_sc_hd__and4_1 _390_ (.A(\prescaler[13] ),
+    .B(\prescaler[12] ),
+    .C(\prescaler[14] ),
+    .D(net42),
+    .X(_209_));
+ sky130_fd_sc_hd__o21ba_1 _391_ (.A1(\prescaler[14] ),
+    .A2(_208_),
+    .B1_N(_209_),
+    .X(_005_));
+ sky130_fd_sc_hd__o2bb2a_1 _392_ (.A1_N(net42),
+    .A2_N(_102_),
+    .B1(_209_),
+    .B2(\prescaler[15] ),
+    .X(_006_));
+ sky130_fd_sc_hd__xor2_1 _393_ (.A(\prescaler[16] ),
+    .B(_103_),
+    .X(_007_));
+ sky130_fd_sc_hd__nand4_1 _394_ (.A(\prescaler[17] ),
+    .B(\prescaler[16] ),
+    .C(net41),
+    .D(_102_),
+    .Y(_210_));
+ sky130_fd_sc_hd__a31o_1 _395_ (.A1(\prescaler[16] ),
+    .A2(net41),
+    .A3(_102_),
+    .B1(\prescaler[17] ),
+    .X(_211_));
+ sky130_fd_sc_hd__and2_1 _396_ (.A(_210_),
+    .B(_211_),
+    .X(_008_));
+ sky130_fd_sc_hd__xnor2_1 _397_ (.A(\prescaler[18] ),
+    .B(_210_),
+    .Y(_009_));
+ sky130_fd_sc_hd__a41oi_1 _398_ (.A1(\prescaler[17] ),
+    .A2(\prescaler[16] ),
+    .A3(\prescaler[18] ),
+    .A4(_103_),
+    .B1(\prescaler[19] ),
+    .Y(_212_));
+ sky130_fd_sc_hd__a21oi_1 _399_ (.A1(_103_),
+    .A2(_104_),
+    .B1(_212_),
+    .Y(_010_));
+ sky130_fd_sc_hd__xnor2_1 _400_ (.A(\prescaler[20] ),
+    .B(net37),
+    .Y(_012_));
+ sky130_fd_sc_hd__a31o_1 _401_ (.A1(\prescaler[20] ),
+    .A2(_103_),
+    .A3(_104_),
+    .B1(\prescaler[21] ),
+    .X(_213_));
+ sky130_fd_sc_hd__nor2_1 _402_ (.A(net37),
+    .B(_107_),
+    .Y(_214_));
+ sky130_fd_sc_hd__o21a_1 _403_ (.A1(net37),
+    .A2(_107_),
+    .B1(_213_),
+    .X(_013_));
+ sky130_fd_sc_hd__o2bb2a_1 _404_ (.A1_N(_105_),
+    .A2_N(_108_),
+    .B1(_214_),
+    .B2(\prescaler[22] ),
+    .X(_014_));
+ sky130_fd_sc_hd__a31o_1 _405_ (.A1(_103_),
+    .A2(_104_),
+    .A3(_108_),
+    .B1(\prescaler[23] ),
+    .X(_215_));
+ sky130_fd_sc_hd__o21a_1 _406_ (.A1(net37),
+    .A2(_110_),
+    .B1(_215_),
+    .X(_015_));
+ sky130_fd_sc_hd__inv_2 _407_ (.A(net46),
+    .Y(_025_));
+ sky130_fd_sc_hd__inv_2 _408_ (.A(net46),
+    .Y(_026_));
+ sky130_fd_sc_hd__inv_2 _409_ (.A(net46),
+    .Y(_027_));
+ sky130_fd_sc_hd__inv_2 _410_ (.A(net46),
+    .Y(_028_));
+ sky130_fd_sc_hd__inv_2 _411_ (.A(net46),
+    .Y(_029_));
+ sky130_fd_sc_hd__inv_2 _412_ (.A(net46),
+    .Y(_030_));
+ sky130_fd_sc_hd__inv_2 _413_ (.A(net46),
+    .Y(_031_));
+ sky130_fd_sc_hd__inv_2 _414_ (.A(net46),
+    .Y(_032_));
+ sky130_fd_sc_hd__inv_2 _415_ (.A(net46),
+    .Y(_033_));
+ sky130_fd_sc_hd__inv_2 _416_ (.A(net46),
+    .Y(_034_));
+ sky130_fd_sc_hd__inv_2 _417_ (.A(net46),
+    .Y(_035_));
+ sky130_fd_sc_hd__inv_2 _418_ (.A(net46),
+    .Y(_036_));
+ sky130_fd_sc_hd__inv_2 _419_ (.A(net46),
+    .Y(_037_));
+ sky130_fd_sc_hd__inv_2 _420_ (.A(net46),
+    .Y(_038_));
+ sky130_fd_sc_hd__inv_2 _421_ (.A(net46),
+    .Y(_039_));
+ sky130_fd_sc_hd__inv_2 _422_ (.A(net46),
+    .Y(_040_));
+ sky130_fd_sc_hd__inv_2 _423_ (.A(net46),
+    .Y(_041_));
+ sky130_fd_sc_hd__inv_2 _424_ (.A(net1),
+    .Y(_042_));
+ sky130_fd_sc_hd__inv_2 _425_ (.A(net1),
+    .Y(_043_));
+ sky130_fd_sc_hd__inv_2 _426_ (.A(net46),
+    .Y(_044_));
+ sky130_fd_sc_hd__inv_2 _427_ (.A(net46),
+    .Y(_045_));
+ sky130_fd_sc_hd__inv_2 _428_ (.A(net46),
+    .Y(_046_));
+ sky130_fd_sc_hd__inv_2 _429_ (.A(net46),
+    .Y(_047_));
+ sky130_fd_sc_hd__inv_2 _430_ (.A(net46),
+    .Y(_048_));
+ sky130_fd_sc_hd__inv_2 _431_ (.A(net46),
+    .Y(_049_));
+ sky130_fd_sc_hd__inv_2 _432_ (.A(net46),
+    .Y(_050_));
+ sky130_fd_sc_hd__inv_2 _433_ (.A(net46),
+    .Y(_051_));
+ sky130_fd_sc_hd__inv_2 _434_ (.A(net46),
+    .Y(_052_));
+ sky130_fd_sc_hd__inv_2 _435_ (.A(net46),
+    .Y(_053_));
+ sky130_fd_sc_hd__inv_2 _436_ (.A(net46),
+    .Y(_054_));
+ sky130_fd_sc_hd__inv_2 _437_ (.A(net46),
+    .Y(_055_));
+ sky130_fd_sc_hd__inv_2 _438_ (.A(net46),
+    .Y(_056_));
+ sky130_fd_sc_hd__inv_2 _439_ (.A(net46),
+    .Y(_057_));
+ sky130_fd_sc_hd__inv_2 _440_ (.A(net46),
+    .Y(_058_));
+ sky130_fd_sc_hd__inv_2 _441_ (.A(net46),
+    .Y(_059_));
+ sky130_fd_sc_hd__inv_2 _442_ (.A(net46),
+    .Y(_060_));
+ sky130_fd_sc_hd__inv_2 _443_ (.A(net46),
+    .Y(_061_));
+ sky130_fd_sc_hd__inv_2 _444_ (.A(net46),
+    .Y(_062_));
+ sky130_fd_sc_hd__inv_2 _445_ (.A(net46),
+    .Y(_063_));
+ sky130_fd_sc_hd__inv_2 _446_ (.A(net46),
+    .Y(_064_));
+ sky130_fd_sc_hd__inv_2 _447_ (.A(net46),
+    .Y(_065_));
+ sky130_fd_sc_hd__dfrtp_4 _448_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_066_),
+    .RESET_B(_024_),
+    .Q(\mode_counter[0] ));
+ sky130_fd_sc_hd__dfrtp_4 _449_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_067_),
+    .RESET_B(_025_),
+    .Q(\mode_counter[1] ));
+ sky130_fd_sc_hd__dfstp_2 _450_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_068_),
+    .SET_B(_026_),
+    .Q(\lfsr_data[0] ));
+ sky130_fd_sc_hd__dfrtp_1 _451_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_069_),
+    .RESET_B(_027_),
+    .Q(\lfsr_data[1] ));
+ sky130_fd_sc_hd__dfrtp_4 _452_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_070_),
+    .RESET_B(_028_),
+    .Q(\lfsr_data[2] ));
+ sky130_fd_sc_hd__dfrtp_4 _453_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_071_),
+    .RESET_B(_029_),
+    .Q(\lfsr_data[3] ));
+ sky130_fd_sc_hd__dfrtp_4 _454_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_072_),
+    .RESET_B(_030_),
+    .Q(\lfsr_data[4] ));
+ sky130_fd_sc_hd__dfstp_1 _455_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_073_),
+    .SET_B(_031_),
+    .Q(\lfsr_data[5] ));
+ sky130_fd_sc_hd__dfstp_2 _456_ (.CLK(clknet_2_2__leaf_clk),
+    .D(_074_),
+    .SET_B(_032_),
+    .Q(\lfsr_data[6] ));
+ sky130_fd_sc_hd__dfstp_2 _457_ (.CLK(clknet_2_2__leaf_clk),
+    .D(_075_),
+    .SET_B(_033_),
+    .Q(\lfsr_data[7] ));
+ sky130_fd_sc_hd__dfrtp_4 _458_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_076_),
+    .RESET_B(_034_),
+    .Q(\lfsr_data[8] ));
+ sky130_fd_sc_hd__dfrtp_4 _459_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_077_),
+    .RESET_B(_035_),
+    .Q(\lfsr_data[9] ));
+ sky130_fd_sc_hd__dfstp_2 _460_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_078_),
+    .SET_B(_036_),
+    .Q(\lfsr_data[10] ));
+ sky130_fd_sc_hd__dfstp_1 _461_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_079_),
+    .SET_B(_037_),
+    .Q(\lfsr_data[11] ));
+ sky130_fd_sc_hd__dfrtp_4 _462_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_080_),
+    .RESET_B(_038_),
+    .Q(\lfsr_data[12] ));
+ sky130_fd_sc_hd__dfstp_2 _463_ (.CLK(clknet_2_2__leaf_clk),
+    .D(_081_),
+    .SET_B(_039_),
+    .Q(\lfsr_data[13] ));
+ sky130_fd_sc_hd__dfrtp_4 _464_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_082_),
+    .RESET_B(_040_),
+    .Q(\lfsr_data[14] ));
+ sky130_fd_sc_hd__dfstp_1 _465_ (.CLK(clknet_2_0__leaf_clk),
+    .D(_083_),
+    .SET_B(_041_),
+    .Q(\lfsr_data[15] ));
+ sky130_fd_sc_hd__dfrtp_4 _466_ (.CLK(clknet_2_3__leaf_clk),
+    .D(_000_),
+    .RESET_B(_042_),
+    .Q(\prescaler[0] ));
+ sky130_fd_sc_hd__dfrtp_2 _467_ (.CLK(clknet_2_3__leaf_clk),
+    .D(_011_),
+    .RESET_B(_043_),
+    .Q(\prescaler[1] ));
+ sky130_fd_sc_hd__dfrtp_2 _468_ (.CLK(clknet_2_3__leaf_clk),
+    .D(_016_),
+    .RESET_B(_044_),
+    .Q(\prescaler[2] ));
+ sky130_fd_sc_hd__dfrtp_1 _469_ (.CLK(clknet_2_3__leaf_clk),
+    .D(_017_),
+    .RESET_B(_045_),
+    .Q(\prescaler[3] ));
+ sky130_fd_sc_hd__dfrtp_1 _470_ (.CLK(clknet_2_3__leaf_clk),
+    .D(_018_),
+    .RESET_B(_046_),
+    .Q(\prescaler[4] ));
+ sky130_fd_sc_hd__dfrtp_1 _471_ (.CLK(clknet_2_3__leaf_clk),
+    .D(_019_),
+    .RESET_B(_047_),
+    .Q(\prescaler[5] ));
+ sky130_fd_sc_hd__dfrtp_1 _472_ (.CLK(clknet_2_3__leaf_clk),
+    .D(_020_),
+    .RESET_B(_048_),
+    .Q(\prescaler[6] ));
+ sky130_fd_sc_hd__dfrtp_1 _473_ (.CLK(clknet_2_3__leaf_clk),
+    .D(_021_),
+    .RESET_B(_049_),
+    .Q(\prescaler[7] ));
+ sky130_fd_sc_hd__dfrtp_1 _474_ (.CLK(clknet_2_2__leaf_clk),
+    .D(_022_),
+    .RESET_B(_050_),
+    .Q(\prescaler[8] ));
+ sky130_fd_sc_hd__dfrtp_1 _475_ (.CLK(clknet_2_2__leaf_clk),
+    .D(_023_),
+    .RESET_B(_051_),
+    .Q(\prescaler[9] ));
+ sky130_fd_sc_hd__dfrtp_1 _476_ (.CLK(clknet_2_2__leaf_clk),
+    .D(_001_),
+    .RESET_B(_052_),
+    .Q(\prescaler[10] ));
+ sky130_fd_sc_hd__dfrtp_1 _477_ (.CLK(clknet_2_2__leaf_clk),
+    .D(_002_),
+    .RESET_B(_053_),
+    .Q(\prescaler[11] ));
+ sky130_fd_sc_hd__dfrtp_1 _478_ (.CLK(clknet_2_2__leaf_clk),
+    .D(_003_),
+    .RESET_B(_054_),
+    .Q(\prescaler[12] ));
+ sky130_fd_sc_hd__dfrtp_1 _479_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_004_),
+    .RESET_B(_055_),
+    .Q(\prescaler[13] ));
+ sky130_fd_sc_hd__dfrtp_1 _480_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_005_),
+    .RESET_B(_056_),
+    .Q(\prescaler[14] ));
+ sky130_fd_sc_hd__dfrtp_1 _481_ (.CLK(clknet_2_2__leaf_clk),
+    .D(_006_),
+    .RESET_B(_057_),
+    .Q(\prescaler[15] ));
+ sky130_fd_sc_hd__dfrtp_2 _482_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_007_),
+    .RESET_B(_058_),
+    .Q(\prescaler[16] ));
+ sky130_fd_sc_hd__dfrtp_1 _483_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_008_),
+    .RESET_B(_059_),
+    .Q(\prescaler[17] ));
+ sky130_fd_sc_hd__dfrtp_1 _484_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_009_),
+    .RESET_B(_060_),
+    .Q(\prescaler[18] ));
+ sky130_fd_sc_hd__dfrtp_1 _485_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_010_),
+    .RESET_B(_061_),
+    .Q(\prescaler[19] ));
+ sky130_fd_sc_hd__dfrtp_1 _486_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_012_),
+    .RESET_B(_062_),
+    .Q(\prescaler[20] ));
+ sky130_fd_sc_hd__dfrtp_1 _487_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_013_),
+    .RESET_B(_063_),
+    .Q(\prescaler[21] ));
+ sky130_fd_sc_hd__dfrtp_1 _488_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_014_),
+    .RESET_B(_064_),
+    .Q(\prescaler[22] ));
+ sky130_fd_sc_hd__dfrtp_4 _489_ (.CLK(clknet_2_1__leaf_clk),
+    .D(_015_),
+    .RESET_B(_065_),
+    .Q(\prescaler[23] ));
+ seven_seg u_seg0 (.num({\display_value[3] ,
+    \display_value[2] ,
+    \display_value[1] ,
+    \display_value[0] }),
+    .seg({net26,
+    net25,
+    net24,
+    net23,
+    net22,
+    net13,
+    net2}));
+ seven_seg u_seg1 (.num({\display_value[7] ,
+    \display_value[6] ,
+    net36,
+    \display_value[4] }),
+    .seg({net6,
+    net5,
+    net4,
+    net3,
+    net29,
+    net28,
+    net27}));
+ seven_seg u_seg2 (.num({net34,
+    \display_value[10] ,
+    net35,
+    \display_value[8] }),
+    .seg({net14,
+    net12,
+    net11,
+    net10,
+    net9,
+    net8,
+    net7}));
+ seven_seg u_seg3 (.num({net30,
+    net31,
+    net32,
+    net33}),
+    .seg({net21,
+    net20,
+    net19,
+    net18,
+    net17,
+    net16,
+    net15}));
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_73_2_Left_0 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_74_2_Left_1 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_75_2_Left_2 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_76_2_Left_3 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_77_2_Left_4 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_78_2_Left_5 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_79_2_Left_6 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_80_2_Left_7 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_81_2_Left_8 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_82_2_Left_9 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_83_2_Left_10 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_84_2_Left_11 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_85_2_Left_12 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_86_2_Left_13 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_87_2_Left_14 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_88_2_Left_15 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_89_2_Left_16 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_90_2_Left_17 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_91_2_Left_18 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_92_2_Left_19 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_93_2_Left_20 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_94_2_Left_21 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_95_2_Left_22 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_96_2_Left_23 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_97_2_Left_24 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_35_Left_25 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_36_Left_26 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_37_Left_27 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_38_Left_28 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_39_Left_29 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_40_Left_30 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_41_Left_31 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_42_Left_32 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_43_Left_33 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_44_Left_34 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_45_Left_35 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_46_Left_36 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_47_Left_37 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_48_Left_38 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_49_Left_39 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_50_Left_40 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_51_Left_41 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_52_Left_42 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_53_Left_43 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_54_Left_44 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_55_Left_45 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_56_Left_46 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_57_Left_47 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_58_Left_48 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_59_Left_49 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_60_Left_50 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_61_Left_51 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_62_Left_52 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_63_Left_53 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_64_Left_54 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_65_Left_55 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_66_Left_56 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_67_Left_57 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_68_Left_58 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_69_Left_59 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_70_Left_60 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_71_Left_61 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_72_Left_62 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_11_2_Left_63 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_12_2_Left_64 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_13_2_Left_65 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_14_2_Left_66 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_15_2_Left_67 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_16_2_Left_68 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_17_2_Left_69 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_18_2_Left_70 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_19_2_Left_71 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_20_2_Left_72 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_21_2_Left_73 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_22_2_Left_74 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_23_2_Left_75 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_24_2_Left_76 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_25_2_Left_77 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_26_2_Left_78 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_27_2_Left_79 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_28_2_Left_80 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_29_2_Left_81 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_30_2_Left_82 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_31_2_Left_83 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_32_2_Left_84 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_33_2_Left_85 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_34_2_Left_86 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_10_2_Left_87 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_0_Left_88 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_1_Left_89 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_2_Left_90 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_3_Left_91 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_4_Left_92 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_5_Left_93 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_6_Left_94 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_7_Left_95 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_8_Left_96 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_9_Left_97 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_0_Right_98 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_1_Right_99 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_2_Right_100 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_3_Right_101 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_4_Right_102 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_5_Right_103 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_6_Right_104 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_7_Right_105 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_8_Right_106 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_9_Right_107 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_35_Right_108 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_36_Right_109 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_37_Right_110 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_38_Right_111 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_39_Right_112 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_40_Right_113 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_41_Right_114 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_42_Right_115 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_43_Right_116 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_44_Right_117 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_45_Right_118 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_46_Right_119 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_47_Right_120 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_48_Right_121 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_49_Right_122 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_50_Right_123 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_51_Right_124 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_52_Right_125 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_53_Right_126 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_54_Right_127 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_55_Right_128 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_56_Right_129 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_57_Right_130 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_58_Right_131 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_59_Right_132 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_60_Right_133 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_61_Right_134 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_62_Right_135 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_63_Right_136 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_64_Right_137 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_65_Right_138 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_66_Right_139 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_67_Right_140 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_68_Right_141 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_69_Right_142 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_70_Right_143 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_71_Right_144 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_72_Right_145 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_98_Right_146 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_99_Right_147 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_100_Right_148 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_101_Right_149 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_102_Right_150 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_103_Right_151 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_104_Right_152 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_105_Right_153 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_106_Right_154 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_107_Right_155 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_108_Right_156 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_109_Right_157 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_110_Right_158 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_111_Right_159 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_112_Right_160 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_113_Right_161 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_114_Right_162 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_115_Right_163 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_116_Right_164 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_117_Right_165 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_118_Right_166 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_119_Right_167 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_120_Right_168 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_121_Right_169 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_122_Right_170 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_123_Right_171 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_10_3_Right_172 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_11_3_Right_173 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_12_3_Right_174 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_13_3_Right_175 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_14_3_Right_176 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_15_3_Right_177 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_16_3_Right_178 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_17_3_Right_179 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_18_3_Right_180 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_19_3_Right_181 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_20_3_Right_182 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_21_3_Right_183 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_22_3_Right_184 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_23_3_Right_185 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_24_3_Right_186 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_25_3_Right_187 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_26_3_Right_188 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_27_3_Right_189 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_28_3_Right_190 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_29_3_Right_191 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_30_3_Right_192 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_31_3_Right_193 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_32_3_Right_194 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_33_3_Right_195 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_34_3_Right_196 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_73_3_Right_197 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_74_3_Right_198 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_75_3_Right_199 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_76_3_Right_200 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_77_3_Right_201 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_78_3_Right_202 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_79_3_Right_203 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_80_3_Right_204 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_81_3_Right_205 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_82_3_Right_206 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_83_3_Right_207 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_84_3_Right_208 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_85_3_Right_209 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_86_3_Right_210 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_87_3_Right_211 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_88_3_Right_212 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_89_3_Right_213 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_90_3_Right_214 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_91_3_Right_215 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_92_3_Right_216 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_93_3_Right_217 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_94_3_Right_218 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_95_3_Right_219 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_96_3_Right_220 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_97_3_Right_221 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_98_Left_222 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_99_Left_223 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_100_Left_224 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_101_Left_225 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_102_Left_226 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_103_Left_227 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_104_Left_228 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_105_Left_229 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_106_Left_230 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_107_Left_231 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_108_Left_232 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_109_Left_233 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_110_Left_234 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_111_Left_235 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_112_Left_236 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_113_Left_237 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_114_Left_238 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_115_Left_239 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_116_Left_240 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_117_Left_241 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_118_Left_242 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_119_Left_243 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_120_Left_244 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_121_Left_245 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_122_Left_246 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_123_Left_247 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_10_3_Left_248 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_11_3_Left_249 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_12_3_Left_250 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_13_3_Left_251 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_14_3_Left_252 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_15_3_Left_253 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_16_3_Left_254 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_17_3_Left_255 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_18_3_Left_256 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_19_3_Left_257 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_20_3_Left_258 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_21_3_Left_259 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_22_3_Left_260 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_23_3_Left_261 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_24_3_Left_262 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_25_3_Left_263 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_26_3_Left_264 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_27_3_Left_265 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_28_3_Left_266 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_29_3_Left_267 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_30_3_Left_268 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_31_3_Left_269 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_32_3_Left_270 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_33_3_Left_271 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_34_3_Left_272 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_11_2_Right_273 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_12_2_Right_274 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_13_2_Right_275 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_14_2_Right_276 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_15_2_Right_277 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_16_2_Right_278 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_17_2_Right_279 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_18_2_Right_280 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_19_2_Right_281 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_20_2_Right_282 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_21_2_Right_283 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_22_2_Right_284 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_23_2_Right_285 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_24_2_Right_286 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_25_2_Right_287 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_26_2_Right_288 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_27_2_Right_289 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_28_2_Right_290 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_29_2_Right_291 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_30_2_Right_292 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_31_2_Right_293 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_32_2_Right_294 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_33_2_Right_295 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_34_2_Right_296 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_10_2_Right_297 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_73_3_Left_298 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_74_3_Left_299 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_75_3_Left_300 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_76_3_Left_301 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_77_3_Left_302 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_78_3_Left_303 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_79_3_Left_304 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_80_3_Left_305 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_81_3_Left_306 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_82_3_Left_307 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_83_3_Left_308 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_84_3_Left_309 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_85_3_Left_310 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_86_3_Left_311 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_87_3_Left_312 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_88_3_Left_313 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_89_3_Left_314 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_90_3_Left_315 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_91_3_Left_316 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_92_3_Left_317 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_93_3_Left_318 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_94_3_Left_319 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_95_3_Left_320 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_96_3_Left_321 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_97_3_Left_322 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_73_2_Right_323 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_74_2_Right_324 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_75_2_Right_325 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_76_2_Right_326 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_77_2_Right_327 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_78_2_Right_328 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_79_2_Right_329 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_80_2_Right_330 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_81_2_Right_331 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_82_2_Right_332 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_83_2_Right_333 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_84_2_Right_334 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_85_2_Right_335 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_86_2_Right_336 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_87_2_Right_337 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_88_2_Right_338 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_89_2_Right_339 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_90_2_Right_340 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_91_2_Right_341 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_92_2_Right_342 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_93_2_Right_343 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_94_2_Right_344 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_95_2_Right_345 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_96_2_Right_346 ();
+ sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_97_2_Right_347 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_0_348 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_0_349 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_0_350 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_0_351 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_0_352 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_0_353 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_0_354 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_0_355 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_0_356 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_1_357 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_1_358 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_1_359 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_1_360 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_2_361 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_2_362 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_2_363 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_2_364 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_2_365 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_3_366 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_3_367 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_3_368 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_3_369 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_4_370 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_4_371 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_4_372 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_4_373 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_4_374 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_5_375 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_5_376 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_5_377 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_5_378 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_6_379 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_6_380 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_6_381 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_6_382 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_6_383 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_7_384 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_7_385 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_7_386 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_7_387 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_8_388 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_8_389 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_8_390 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_8_391 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_8_392 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_9_393 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_9_394 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_9_395 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_9_396 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_9_397 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_9_398 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_9_399 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_9_400 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_9_401 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_12_2_402 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_14_2_403 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_16_2_404 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_18_2_405 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_20_2_406 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_22_2_407 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_24_2_408 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_26_2_409 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_28_2_410 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_30_2_411 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_32_2_412 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_34_2_413 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_35_414 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_35_415 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_35_416 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_35_417 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_35_418 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_35_419 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_35_420 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_35_421 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_35_422 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_36_423 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_36_424 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_36_425 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_36_426 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_36_427 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_37_428 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_37_429 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_37_430 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_37_431 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_38_432 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_38_433 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_38_434 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_38_435 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_38_436 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_39_437 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_39_438 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_39_439 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_39_440 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_40_441 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_40_442 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_40_443 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_40_444 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_40_445 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_41_446 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_41_447 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_41_448 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_41_449 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_42_450 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_42_451 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_42_452 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_42_453 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_42_454 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_43_455 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_43_456 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_43_457 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_43_458 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_44_459 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_44_460 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_44_461 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_44_462 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_44_463 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_45_464 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_45_465 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_45_466 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_45_467 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_46_468 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_46_469 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_46_470 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_46_471 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_46_472 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_47_473 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_47_474 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_47_475 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_47_476 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_48_477 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_48_478 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_48_479 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_48_480 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_48_481 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_49_482 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_49_483 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_49_484 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_49_485 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_50_486 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_50_487 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_50_488 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_50_489 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_50_490 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_51_491 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_51_492 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_51_493 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_51_494 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_52_495 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_52_496 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_52_497 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_52_498 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_52_499 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_53_500 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_53_501 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_53_502 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_53_503 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_54_504 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_54_505 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_54_506 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_54_507 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_54_508 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_55_509 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_55_510 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_55_511 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_55_512 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_56_513 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_56_514 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_56_515 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_56_516 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_56_517 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_57_518 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_57_519 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_57_520 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_57_521 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_58_522 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_58_523 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_58_524 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_58_525 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_58_526 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_59_527 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_59_528 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_59_529 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_59_530 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_60_531 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_60_532 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_60_533 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_60_534 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_60_535 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_61_536 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_61_537 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_61_538 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_61_539 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_62_540 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_62_541 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_62_542 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_62_543 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_62_544 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_63_545 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_63_546 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_63_547 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_63_548 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_64_549 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_64_550 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_64_551 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_64_552 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_64_553 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_65_554 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_65_555 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_65_556 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_65_557 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_66_558 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_66_559 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_66_560 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_66_561 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_66_562 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_67_563 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_67_564 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_67_565 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_67_566 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_68_567 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_68_568 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_68_569 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_68_570 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_68_571 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_69_572 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_69_573 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_69_574 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_69_575 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_70_576 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_70_577 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_70_578 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_70_579 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_70_580 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_71_581 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_71_582 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_71_583 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_71_584 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_72_585 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_72_586 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_72_587 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_72_588 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_72_589 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_72_590 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_72_591 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_72_592 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_72_593 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_74_2_594 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_76_2_595 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_78_2_596 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_80_2_597 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_82_2_598 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_84_2_599 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_86_2_600 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_88_2_601 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_90_2_602 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_92_2_603 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_94_2_604 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_96_2_605 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_98_606 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_98_607 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_98_608 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_98_609 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_98_610 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_98_611 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_98_612 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_98_613 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_98_614 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_99_615 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_99_616 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_99_617 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_99_618 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_100_619 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_100_620 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_100_621 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_100_622 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_100_623 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_101_624 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_101_625 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_101_626 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_101_627 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_102_628 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_102_629 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_102_630 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_102_631 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_102_632 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_103_633 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_103_634 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_103_635 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_103_636 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_104_637 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_104_638 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_104_639 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_104_640 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_104_641 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_105_642 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_105_643 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_105_644 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_105_645 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_106_646 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_106_647 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_106_648 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_106_649 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_106_650 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_107_651 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_107_652 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_107_653 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_107_654 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_108_655 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_108_656 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_108_657 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_108_658 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_108_659 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_109_660 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_109_661 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_109_662 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_109_663 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_110_664 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_110_665 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_110_666 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_110_667 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_110_668 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_111_669 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_111_670 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_111_671 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_111_672 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_112_673 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_112_674 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_112_675 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_112_676 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_112_677 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_113_678 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_113_679 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_113_680 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_113_681 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_114_682 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_114_683 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_114_684 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_114_685 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_114_686 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_115_687 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_115_688 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_115_689 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_115_690 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_116_691 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_116_692 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_116_693 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_116_694 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_116_695 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_117_696 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_117_697 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_117_698 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_117_699 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_118_700 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_118_701 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_118_702 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_118_703 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_118_704 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_119_705 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_119_706 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_119_707 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_119_708 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_120_709 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_120_710 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_120_711 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_120_712 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_120_713 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_121_714 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_121_715 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_121_716 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_121_717 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_122_718 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_122_719 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_122_720 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_122_721 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_122_722 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_123_723 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_123_724 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_123_725 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_123_726 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_123_727 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_123_728 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_123_729 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_123_730 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_123_731 ();
+ sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_10_2_732 ();
+ sky130_fd_sc_hd__buf_6 input1 (.A(rst),
+    .X(net1));
+ sky130_fd_sc_hd__buf_2 output2 (.A(net2),
+    .X(leds_out[0]));
+ sky130_fd_sc_hd__buf_2 output3 (.A(net3),
+    .X(leds_out[10]));
+ sky130_fd_sc_hd__buf_2 output4 (.A(net4),
+    .X(leds_out[11]));
+ sky130_fd_sc_hd__buf_2 output5 (.A(net5),
+    .X(leds_out[12]));
+ sky130_fd_sc_hd__buf_2 output6 (.A(net6),
+    .X(leds_out[13]));
+ sky130_fd_sc_hd__buf_2 output7 (.A(net7),
+    .X(leds_out[14]));
+ sky130_fd_sc_hd__buf_2 output8 (.A(net8),
+    .X(leds_out[15]));
+ sky130_fd_sc_hd__buf_2 output9 (.A(net9),
+    .X(leds_out[16]));
+ sky130_fd_sc_hd__buf_2 output10 (.A(net10),
+    .X(leds_out[17]));
+ sky130_fd_sc_hd__buf_2 output11 (.A(net11),
+    .X(leds_out[18]));
+ sky130_fd_sc_hd__buf_2 output12 (.A(net12),
+    .X(leds_out[19]));
+ sky130_fd_sc_hd__buf_2 output13 (.A(net13),
+    .X(leds_out[1]));
+ sky130_fd_sc_hd__buf_2 output14 (.A(net14),
+    .X(leds_out[20]));
+ sky130_fd_sc_hd__buf_2 output15 (.A(net15),
+    .X(leds_out[21]));
+ sky130_fd_sc_hd__buf_2 output16 (.A(net16),
+    .X(leds_out[22]));
+ sky130_fd_sc_hd__buf_2 output17 (.A(net17),
+    .X(leds_out[23]));
+ sky130_fd_sc_hd__buf_2 output18 (.A(net18),
+    .X(leds_out[24]));
+ sky130_fd_sc_hd__buf_2 output19 (.A(net19),
+    .X(leds_out[25]));
+ sky130_fd_sc_hd__buf_2 output20 (.A(net20),
+    .X(leds_out[26]));
+ sky130_fd_sc_hd__buf_2 output21 (.A(net21),
+    .X(leds_out[27]));
+ sky130_fd_sc_hd__buf_2 output22 (.A(net22),
+    .X(leds_out[2]));
+ sky130_fd_sc_hd__buf_2 output23 (.A(net23),
+    .X(leds_out[3]));
+ sky130_fd_sc_hd__buf_2 output24 (.A(net24),
+    .X(leds_out[4]));
+ sky130_fd_sc_hd__buf_2 output25 (.A(net25),
+    .X(leds_out[5]));
+ sky130_fd_sc_hd__buf_2 output26 (.A(net26),
+    .X(leds_out[6]));
+ sky130_fd_sc_hd__buf_2 output27 (.A(net27),
+    .X(leds_out[7]));
+ sky130_fd_sc_hd__buf_2 output28 (.A(net28),
+    .X(leds_out[8]));
+ sky130_fd_sc_hd__buf_2 output29 (.A(net29),
+    .X(leds_out[9]));
+ sky130_fd_sc_hd__buf_4 wire30 (.A(\display_value[15] ),
+    .X(net30));
+ sky130_fd_sc_hd__buf_4 wire31 (.A(\display_value[14] ),
+    .X(net31));
+ sky130_fd_sc_hd__buf_4 wire32 (.A(\display_value[13] ),
+    .X(net32));
+ sky130_fd_sc_hd__buf_4 wire33 (.A(\display_value[12] ),
+    .X(net33));
+ sky130_fd_sc_hd__buf_4 wire34 (.A(\display_value[11] ),
+    .X(net34));
+ sky130_fd_sc_hd__buf_4 wire35 (.A(\display_value[9] ),
+    .X(net35));
+ sky130_fd_sc_hd__buf_4 wire36 (.A(\display_value[5] ),
+    .X(net36));
+ sky130_fd_sc_hd__clkbuf_4 wire37 (.A(net38),
+    .X(net37));
+ sky130_fd_sc_hd__buf_2 max_cap38 (.A(_106_),
+    .X(net38));
+ sky130_fd_sc_hd__buf_1 max_cap39 (.A(_151_),
+    .X(net39));
+ sky130_fd_sc_hd__buf_1 wire40 (.A(_139_),
+    .X(net40));
+ sky130_fd_sc_hd__buf_1 max_cap41 (.A(net42),
+    .X(net41));
+ sky130_fd_sc_hd__buf_1 max_cap42 (.A(net44),
+    .X(net42));
+ sky130_fd_sc_hd__clkbuf_1 max_cap43 (.A(net44),
+    .X(net43));
+ sky130_fd_sc_hd__buf_1 max_cap44 (.A(_101_),
+    .X(net44));
+ sky130_fd_sc_hd__clkbuf_1 max_cap45 (.A(_156_),
+    .X(net45));
+ sky130_fd_sc_hd__buf_12 max_cap46 (.A(net1),
+    .X(net46));
+ sky130_fd_sc_hd__clkbuf_16 clkbuf_0_clk (.A(clk),
+    .X(clknet_0_clk));
+ sky130_fd_sc_hd__clkbuf_16 clkbuf_2_0__f_clk (.A(clknet_0_clk),
+    .X(clknet_2_0__leaf_clk));
+ sky130_fd_sc_hd__clkbuf_16 clkbuf_2_1__f_clk (.A(clknet_0_clk),
+    .X(clknet_2_1__leaf_clk));
+ sky130_fd_sc_hd__clkbuf_16 clkbuf_2_2__f_clk (.A(clknet_0_clk),
+    .X(clknet_2_2__leaf_clk));
+ sky130_fd_sc_hd__clkbuf_16 clkbuf_2_3__f_clk (.A(clknet_0_clk),
+    .X(clknet_2_3__leaf_clk));
+ sky130_fd_sc_hd__clkbuf_4 clkload0 (.A(clknet_2_0__leaf_clk));
+ sky130_fd_sc_hd__bufinv_16 clkload1 (.A(clknet_2_2__leaf_clk));
+ sky130_fd_sc_hd__clkinvlp_4 clkload2 (.A(clknet_2_3__leaf_clk));
+endmodule

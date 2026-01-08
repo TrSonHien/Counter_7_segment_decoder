@@ -1,0 +1,49 @@
+{
+	"DESIGN_NAME": "top_complex_system",
+	"VERILOG_FILES": ["dir::src/top_complex_system.v", "dir::src/seven_seg_bb.v"],
+	"CLOCK_PORT": "clk",
+	"CLOCK_PERIOD": 7.0,
+	"PNR_SDC_FILE": "dir::src/pnr.sdc",
+	"SIGNOFF_SDC_FILE": "dir::src/signoff.sdc",
+	"FP_PIN_ORDER_CFG": "dir::pin_order.cfg",
+
+	"GRT_ANTENNA_ITERS": 10,
+	"RUN_HEURISTIC_DIODE_INSERTION": true,
+	"SYNTH_STRATEGY": "DELAY 2",
+	"MAX_FANOUT_CONSTRAINT": 6,
+	"FP_PDN_MULTILAYER": true,
+	"FP_SIZING": "absolute",
+	"DIE_AREA": [0, 0, 140, 160],
+
+	"FP_CORE_UTIL": 65,
+        "PL_TARGET_DENSITY_PCT": 55,
+	"FP_PDN_VPITCH": 20,
+        "FP_PDN_HPITCH": 20,
+        "//FP_PDN_VOFFSET": 8,
+        "//FP_PDN_HOFFSET": 8,
+
+	
+	"PL_MACRO_HALO": "5 5",
+	"FP_PDN_HORIZONTAL_HALO": 5,
+	"FP_PDN_VERTICAL_HALO": 5,
+	"MACROS": {
+		"seven_seg": {
+			"gds": "dir::macro_7seg/gds/seven_seg.gds", 
+			"lef": "dir::macro_7seg/lef/seven_seg.lef",
+			"lib": {
+				"*": "dir::macro_7seg/lib/nom_ss_100C_1v60/seven_seg__nom_ss_100C_1v60.lib"
+			},
+			"instances": {
+  	  	                "u_seg0": { "location": [10, 105], "orientation": "S" },
+                  	        "u_seg1": { "location": [10, 10], "orientation": "S" },
+                		"u_seg2": { "location": [95, 10], "orientation": "N" },
+               		        "u_seg3": { "location": [95, 105],  "orientation": "N" }
+             		}
+		}
+	},
+
+	"VDD_NETS": ["vccd1"],
+	"GND_NETS": ["vssd1"],
+	"PDN_MACRO_CONNECTIONS": ["u_seg.* vccd1 vssd1 VPWR VGND"]
+	
+}
